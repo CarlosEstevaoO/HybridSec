@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+colorama
+urllib3
+tldextract
+python-Wappalyzer
